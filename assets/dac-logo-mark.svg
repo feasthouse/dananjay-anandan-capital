@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 56" fill="none" role="img" aria-label="Dananjay Anandan Capital monogram">
+  <!-- Outer architectural arch -->
+  <path d="M6 49V22a18 18 0 0 1 36 0v27H6Z" stroke="#1C2E26" stroke-width="1.6" stroke-linejoin="round" />
+  <!-- Subtle inner crown curve -->
+  <path d="M10.5 18.5a14.5 14.5 0 0 1 27 0" stroke="#8F7045" stroke-width="1.2" stroke-linecap="round" />
+  <!-- Center pillar spine (learning & continuity) -->
+  <line x1="24" y1="27" x2="24" y2="48" stroke="#8F7045" stroke-width="1.25" />
+  <!-- Left D arc -->
+  <path d="M6 25c10 0 14 4.2 14 9.5S16 44 6 44" stroke="#1C2E26" stroke-width="1.45" stroke-linecap="round" />
+  <!-- Right C arc -->
+  <path d="M42 25c-10 0-14 4.2-14 9.5S32 44 42 44" stroke="#1C2E26" stroke-width="1.45" stroke-linecap="round" />
+  <!-- Central A apex -->
+  <path d="M10 43.5 24 4l14 39.5" stroke="#1C2E26" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Inner brass chevron -->
+  <path d="M15 41.5 24 12.5l9 29" stroke="#8F7045" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- Open book base -->
+  <path d="M6 46.5c6.5-2.2 12.5-1.6 18 2 5.5-3.6 11.5-4.2 18-2" stroke="#8F7045" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
