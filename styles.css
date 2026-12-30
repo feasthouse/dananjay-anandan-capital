@@ -235,6 +235,13 @@ button {
   border-left: 1px solid var(--brass);
 }
 
+.hero-motto-translation {
+  display: block;
+  font-size: 0.88em;
+  opacity: 0.92;
+  margin-top: 0.15rem;
+}
+
 .site-nav {
   display: flex;
   align-items: center;
